@@ -26,10 +26,10 @@ const operatingAreas = [
   },
   {
     number: "04",
-    title: "당근·Threads 콘텐츠 운영",
+    title: "당근 콘텐츠 운영",
     summary: "추가 광고비 없이 지역에 매일 알립니다",
-    body: "사장님이 공유해주신 사진과 네이버 플레이스에 등록된 사진을 활용해 당근 게시물과 Threads 콘텐츠를 매일 작성합니다. 광고비를 추가로 집행하지 않고 지역 주민에게 매장 소식을 알리는 운영입니다.",
-    items: ["당근 게시물 매일 작성", "Threads 게시물 매일 작성", "지역 주민 대상 무료 홍보 콘텐츠 운영"],
+    body: "사장님이 공유해주신 사진과 네이버 플레이스에 등록된 사진을 활용해 당근 게시물을 매일 작성합니다. 추가 광고비를 집행하지 않고 지역 주민에게 매장 소식을 알리는 운영입니다.",
+    items: ["당근 게시물 매일 작성", "공유 사진·플레이스 사진 활용", "지역 주민 대상 무료 홍보 콘텐츠 운영"],
   },
   {
     number: "05",
@@ -70,7 +70,7 @@ export default function Home() {
             <div className="hero-copy">
               <p className="kicker">DONGHAENG COMPANY · ONLINE OPERATING PARTNER</p>
               <h1>사장님이 매장에 집중하는 동안,<br /><em>온라인은 동행이 챙깁니다.</em></h1>
-              <p className="hero-lead">네이버 검색광고 모니터링, 리뷰답글, SEO 세팅, 당근·Threads 게시물까지.<br className="desktop-only" /> 매장에서 시간을 내기 어려운 온라인 운영을 매일 대신 관리합니다.</p>
+              <p className="hero-lead">네이버 검색광고 모니터링, 리뷰답글, SEO 세팅, 당근 게시물까지.<br className="desktop-only" /> 매장에서 시간을 내기 어려운 온라인 운영을 매일 대신 관리합니다.</p>
               <div className="hero-actions"><a className="button primary" href="#problem">내 매장 운영 빈틈 확인하기 <span>↓</span></a><a className="text-link" href="#operating">실제로 해드리는 일 <span>→</span></a></div>
               <div className="hero-trust"><span>플레이스 관리</span><i>·</i><span>매일 광고 확인</span><i>·</i><span>콘텐츠 매일 작성</span><i>·</i><span>디자인 월 2회</span></div>
             </div>
@@ -84,7 +84,7 @@ export default function Home() {
             <div className="problem-grid">
               <article><span>01 · 매장에서 밀리는 일</span><h3>리뷰답글과<br />고객 반응 확인</h3><p>답글을 달고 싶어도 바쁘고, 어떤 리뷰가 쌓이는지 매일 확인하기 어렵습니다.</p></article>
               <article><span>02 · 매일 봐야 하는 일</span><h3>검색광고와<br />노출 상태 확인</h3><p>광고를 켜둔 뒤 클릭·CPC·소진 속도를 계속 보지 못하면 조정 시기를 놓칩니다.</p></article>
-              <article><span>03 · 끊기기 쉬운 일</span><h3>지역 주민에게<br />매장 소식 알리기</h3><p>당근과 Threads에 올릴 콘텐츠를 매일 준비하고 작성하는 일은 생각보다 꾸준함이 필요합니다.</p></article>
+              <article><span>03 · 끊기기 쉬운 일</span><h3>지역 주민에게<br />매장 소식 알리기</h3><p>당근에 올릴 콘텐츠를 매일 준비하고 작성하는 일은 생각보다 꾸준함이 필요합니다.</p></article>
             </div>
             <div className="problem-answer"><span>동행컴퍼니가 대신하는 일</span><strong>하루 1만원으로,<br /><em>사장님이 매장에서 신경 쓰기 어려운 온라인 운영을 매일 챙깁니다.</em></strong></div>
           </div>
